@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOESIS — Educational Resources</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="styleunificado.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- =============================================
+       CURSOR PERSONALIZADO (punto que sigue al mouse)
+  ============================================= -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+<nav class="navbar" id="navbar">
+<div class="nav-inner">
+<div class="nav-logo">NOESIS</div>
+<div class="nav-links" id="navLinks">
+<a class="nav-link" href="#">MENU</a>
+<a class="nav-link" href="#">MARKETPLACE</a>
+<a class="nav-link" href="#">STUDY MATERIAL</a>
+<a class="nav-link" href="#">BOOKS</a>
+</div>
+<div class="nav-icons">
+<button aria-label="Cart" class="nav-icon-btn">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" x2="21" y1="6" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path></svg>
+</button>
+<button aria-label="User" class="nav-icon-btn">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+</button>
+<button aria-label="Menu" class="hamburger" id="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</div>
+</nav>
+<section class="hero">
+<div class="hero-image-wrap">
+<video autoplay="" class="hero.img" loop="" muted="" playsinline="">
+<source src="IMG/Noesis- intro interfaz.mp4" type="video/mp4"/>
+</video>
+<div class="hero-overlay"></div>
+</div>
+</section>
+<section class="about fade-in-section">
+<div class="about-inner">
+<div class="about-left">
+<h2 class="about-title">ABOUT US</h2>
+<p class="about-text">
+          At Noesis, we believe everyone deserves access to tools that support their learning journey.
+          Our goal is to help students from elementary, middle school, high school, and university by
+          providing study materials, educational resources, and affordable school supplies. We are
+          building a modern space where learning, sharing, and growing become easier and more
+          accessible for everyone.
+        </p>
+</div>
+<div class="about-right">
+<div class="about-badge">
+<span class="badge-logo">NOESIS</span>
+<span class="badge-sub">Educational resources</span>
+</div>
+</div>
+</div>
+</section>
+<section class="offer fade-in-section">
+<div class="offer-card">
+<img alt="FocoIndexPrincipal" class="offer-deco offer-deco--left" src="img/img1.png"/>
+<img alt="LibroIndexPrincipal" class="offer-deco offer-deco--right" src="img/img2.png"/>
+<h2 class="offer-title">WHAT WE OFFER</h2>
+<p class="offer-text">
+        We offer study materials, notes, guides, summaries, and educational resources for students
+        from elementary school to university. We also provide affordable school supplies and
+        second-hand academic items to make learning more accessible for everyone. Our platform is
+        designed to help students study, stay organized, and explore knowledge in a modern, creative,
+        and supportive environment.
+      </p>
+</div>
+</section>
+<section class="services fade-in-section">
+<img alt="" class="puzzle puzzle--left" src="icons/puzzle-left.png"/>
+<img alt="" class="puzzle puzzle--right" src="icons/puzzle-right.png"/>
+<h2 class="services-title">OUR SERVICES</h2>
+<div class="services-grid">
+<div class="service-card service-card--1">
+<div class="service-body">
+<p>Access useful books and reading resources for different academic levels and subjects.</p>
+</div>
+<div class="service-label">BOOKS</div>
+<div class="service-arrow">
+<svg fill="none" viewbox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 10 Q20 2 38 10" fill="none" stroke="#355B4C" stroke-linecap="round" stroke-width="2"></path>
+<path d="M33 6 L38 10 L33 14" fill="none" stroke="#355B4C" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<div class="service-card service-card--2">
+<div class="service-body">
+<p>Buy, sell, or exchange affordable school supplies and second-hand study items.</p>
+</div>
+<div class="service-label">MARKET PLACE</div>
+<div class="service-arrow">
+<svg fill="none" viewbox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 10 Q20 2 38 10" fill="none" stroke="#355B4C" stroke-linecap="round" stroke-width="2"></path>
+<path d="M33 6 L38 10 L33 14" fill="none" stroke="#355B4C" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<div class="service-card service-card--3">
+<div class="service-body">
+<p>Find notes, guides, summaries, and educational resources designed to support students at every level.</p>
+</div>
+<div class="service-label">STUDY</div>
+<div class="service-arrow">
+<svg fill="none" viewbox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 10 Q20 2 38 10" fill="none" stroke="#355B4C" stroke-linecap="round" stroke-width="2"></path>
+<path d="M33 6 L38 10 L33 14" fill="none" stroke="#355B4C" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<div class="service-card service-card--4">
+<div class="service-body">
+<p>Discover study kits, productivity tools, and helpful tips to improve learning habits.</p>
+</div>
+<div class="service-label">KITS and TIPS</div>
+<div class="service-arrow">
+<svg fill="none" viewbox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 10 Q20 2 38 10" fill="none" stroke="#355B4C" stroke-linecap="round" stroke-width="2"></path>
+<path d="M33 6 L38 10 L33 14" fill="none" stroke="#355B4C" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+</div>
+</section>
+<section class="vision fade-in-section">
+<div class="vision-collage">
+<div class="vision-vid-left">
+<video autoplay="" class="video-card" loop="" muted="" playsinline="">
+<source src="VID/video1.mp4" type="video/mp4"/>
+</video>
+</div>
+<div class="vision-center-col">
+<div class="vision-label-box">
+<span>VISION</span>
+</div>
+<div class="vision-img-center">
+<img alt="Kids studying with a globe" src="IMG/img3.png"/>
+</div>
+</div>
+<div class="vision-right-col">
+<div class="vision-img-right">
+<video autoplay="" loop="" muted="" playsinline="">
+<source src="VID/video2.mp4" type="video/mp4"/>
+</video>
+</div>
+<div class="vision-text-box">
+<p>
+            To create learning opportunities for students of all levels by providing accessible
+            study materials, affordable resources, and a community where financial limitations
+            never become a barrier to education.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- =============================================
+       AYUDA — preguntas frecuentes (FAQ)
+  ============================================= -->
+<!-- =============================================
+       AYUDA — preguntas frecuentes (FAQ)
+  ============================================= -->
+<!-- =============================================
+     VIDEOS + FAQ
+============================================= -->
+<section class="faq-section" id="ayuda">
+<div class="faq-videos-wrapper">
+<!-- Video izquierdo -->
+<div class="faq-video">
+<video autoplay="" loop="" muted="" playsinline="" src="img/video1.mp4"></video>
+</div>
+<!-- FAQ -->
+<div class="container">
+<div class="faq-inner">
+<div class="section-header">
+<span class="section-tag">Ayuda</span>
+<h2 class="section-title">Preguntas frecuentes</h2>
+</div>
+<div class="faq-list">
+<div class="faq-item">
+<button aria-expanded="false" class="faq-q">
+              ¿Noesis cobra comisión por las ventas? <i class="ph ph-caret-down"></i>
+</button>
+<div class="faq-a">
+<p>No. Noesis es completamente gratuito para los estudiantes de David, Chiriquí. No cobramos ninguna comisión por ventas ni intercambios.</p>
+</div>
+</div>
+<div class="faq-item">
+<button aria-expanded="false" class="faq-q">
+              ¿Cómo me registro? <i class="ph ph-caret-down"></i>
+</button>
+<div class="faq-a">
+<p>Solo necesitas tu correo universitario o cédula para verificar que eres estudiante en David. El proceso toma menos de 2 minutos.</p>
+</div>
+</div>
+<div class="faq-item">
+<button aria-expanded="false" class="faq-q">
+              ¿Cómo se hacen los pagos? <i class="ph ph-caret-down"></i>
+</button>
+<div class="faq-a">
+<p>Los pagos se acuerdan directamente entre compradores y vendedores. Puedes pagar en efectivo al recoger el artículo en campus o usar Yappy/transferencia bancaria.</p>
+</div>
+</div>
+<div class="faq-item">
+<button aria-expanded="false" class="faq-q">
+              ¿Puedo publicar desde cualquier universidad de David? <i class="ph ph-caret-down"></i>
+</button>
+<div class="faq-a">
+<p>Sí. Noesis está abierto a estudiantes de la UTP, UNACHI, USMA, ISAE y demás universidades con sede en David, Chiriquí.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Video derecho -->
+<div class="faq-video">
+<video autoplay="" loop="" muted="" playsinline="" src="img/video2.mp4"></video>
+</div>
+</div>
+</section>
+<!-- =============================================
+       CONTACTO — formulario de contacto
+  ============================================= -->
+<section class="contact-section" id="contacto">
+<div class="container contact-inner">
+<!-- Información de contacto -->
+<div class="contact-info">
+<span class="section-tag">Contáctanos</span>
+<h2 class="section-title">Estamos en David</h2>
+<p>¿Tienes dudas, sugerencias o quieres unirte como colaborador?
+           Escríbenos y te respondemos rápido.</p>
+<ul class="contact-list">
+<li><i class="ph ph-envelope"></i> hola@noesis.pa</li>
+<li><i class="ph ph-whatsapp-logo"></i> +507 6000-0000</li>
+<li><i class="ph ph-map-pin"></i> David, Chiriquí, Panamá</li>
+</ul>
+</div>
+<!-- Formulario de contacto -->
+<form class="contact-form" id="contactForm" novalidate="">
+<div class="form-group">
+<label for="nombre">Nombre</label>
+<input id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="email">Correo electrónico</label>
+<input id="email" name="email" placeholder="tucorreo@universidad.edu" required="" type="email"/>
+</div>
+<div class="form-group">
+<label for="mensaje">Mensaje</label>
+<textarea id="mensaje" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..." required="" rows="4"></textarea>
+</div>
+<!-- Mensaje de éxito tras envío -->
+<div class="form-success" id="formSuccess">
+<i class="ph ph-check-circle"></i> ¡Mensaje enviado! Te contactamos pronto.
+        </div>
+<button class="btn btn-primary btn-full" type="submit">
+<i class="ph ph-paper-plane-tilt"></i> Enviar mensaje
+        </button>
+</form>
+</div>
+</section>
+<footer class="footer">
+<div class="footer-inner">
+<!-- Logo y descripción breve -->
+<div class="footer-brand">
+<a class="nav-logo footer-logo" href="#">
+<span class="logo-text">NOESIS</span>
+</a>
+<p>El marketplace universitario de<br/>David, Chiriquí.</p>
+</div>
+<!-- Links rápidos del footer -->
+<div class="footer-links">
+<h4>Plataforma</h4>
+<ul>
+<li><a href="#marketplace">Marketplace</a></li>
+<li><a href="#intercambios">Intercambios</a></li>
+<li><a href="#kits">Kits de Inicio</a></li>
+</ul>
+</div>
+<div class="footer-links">
+<h4>Soporte</h4>
+<ul>
+<li><a href="#ayuda">Ayuda / FAQ</a></li>
+<li><a href="#contacto">Contáctanos</a></li>
+<li><a href="#">Términos de uso</a></li>
+</ul>
+</div>
+<!-- Redes sociales -->
+<div class="footer-social">
+<h4>Síguenos</h4>
+<div class="social-icons">
+<a href="https://instagram.com">
+<img alt="Instagram" src="img/instagram.webp"/>
+</a>
+<a href="https://facebook.com">
+<img alt="Facebook" src="img/Facebook.png"/>
+</a>
+<a href="https://wa.me/50760000000">
+<img alt="WhatsApp" src="img/WhatsApp.png"/>
+</a>
+</div>
+</div>
+</div>
+<!-- Línea de copyright -->
+<div class="footer-bottom">
+<p>© 2025 Noesis · Todos los derechos reservados · David, Chiriquí, Panamá</p>
+</div>
+</footer>
+<!-- Script de interactividad externo -->
+<script src="jsunificado.js"></script>
+</body>
+</html>
